@@ -1,0 +1,140 @@
+<svg width="960" height="236" viewBox="0 0 960 236" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="arcGrain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" seed="19" result="noise" />
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono" />
+      <feComponentTransfer in="mono" result="soft">
+        <feFuncA type="linear" slope="0.1" />
+      </feComponentTransfer>
+      <feBlend in="SourceGraphic" in2="soft" mode="overlay" />
+    </filter>
+
+    <filter id="cardDrop" x="-8%" y="-8%" width="120%" height="124%">
+      <feDropShadow dx="3" dy="6" stdDeviation="4" flood-color="#030712" flood-opacity="0.5" />
+    </filter>
+
+    <pattern id="arcDots" x="0" y="0" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#93C5FD" fill-opacity="0.18" />
+    </pattern>
+
+    <linearGradient id="arcBg" x1="0" y1="0" x2="960" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A1A42" />
+      <stop offset="50%" stop-color="#1545E6" />
+      <stop offset="100%" stop-color="#0B225E" />
+    </linearGradient>
+
+    <clipPath id="arcClip">
+      <rect width="960" height="236" rx="16" />
+    </clipPath>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+      @keyframes flowDash {
+        to { stroke-dashoffset: -24; }
+      }
+      @keyframes nodePulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      .wire { stroke-dasharray: 6 6; animation: flowDash 1.4s linear infinite; }
+      .pulse { animation: nodePulse 2.4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#arcClip)">
+    
+    <g filter="url(#arcGrain)">
+      <rect width="960" height="236" fill="url(#arcBg)" />
+
+      
+      <path d="M-5,52 L140,42 L310,56 L510,40 L720,54 L965,42 L965,194 L790,182 L590,198 L360,184 L160,196 L-5,184 Z" fill="#EFECE6" />
+      <path d="M-5,58 L140,48 L310,62 L510,46 L720,60 L965,48 L965,188 L790,176 L590,192 L360,178 L160,190 L-5,178 Z" fill="#081538" />
+
+      
+      <path d="M-5,170 L32,190 L52,238 L-5,238 Z" fill="#F4F1EA" />
+      <path d="M-5,176 L28,194 L46,238 L-5,238 Z" fill="#2EE55B" />
+
+      
+      <path d="M810,-4 L832,18 L896,14 L965,24 L965,-4 Z" fill="#C6A784" />
+      <rect x="858" y="4" width="66" height="16" rx="1.5" transform="rotate(-5 858 4)" fill="#EFE9DC" fill-opacity="0.78" />
+    </g>
+
+    
+    <circle class="pulse" cx="38" cy="26" r="4" fill="#2EE55B" />
+    <text x="50" y="30" class="mono" font-size="10.5" font-weight="700" fill="#FAF7F2" letter-spacing="0.9">HOW MY DOMAINS CONNECT // SILICON TO BIG DATA TO CRAFT</text>
+
+    
+    <line class="wire" x1="234" y1="126" x2="262" y2="126" stroke="#2EE55B" stroke-width="2.2" />
+    <polygon points="258,121 266,126 258,131" fill="#2EE55B" />
+
+    <line class="wire" x1="466" y1="126" x2="494" y2="126" stroke="#2EE55B" stroke-width="2.2" />
+    <polygon points="490,121 498,126 490,131" fill="#2EE55B" />
+
+    <line class="wire" x1="698" y1="126" x2="726" y2="126" stroke="#2EE55B" stroke-width="2.2" />
+    <polygon points="722,121 730,126 722,131" fill="#2EE55B" />
+
+    
+    <g transform="translate(28, 56)" filter="url(#cardDrop)">
+      <polygon points="-4,-4 104,-6 210,-3 211,72 209,144 102,146 -5,143 -6,70" fill="#F4F1EA" />
+      <rect x="0" y="0" width="206" height="140" rx="7" fill="#0B1120" />
+      <rect x="0" y="0" width="206" height="140" rx="7" fill="url(#arcDots)" opacity="0.5" />
+      <rect x="14" y="14" width="96" height="20" rx="4" fill="#1545E6" />
+      <text x="62" y="27.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#FAF7F2">01 · ECE &amp; EDGE</text>
+      <text x="14" y="57" class="sans" font-size="14.5" font-weight="800" fill="#FAF7F2">Physical AI &amp; IoT</text>
+      <text x="14" y="76" class="sans" font-size="10.8" fill="#CBD5E1">Sensors, embedded Linux,</text>
+      <text x="14" y="91" class="sans" font-size="10.8" fill="#CBD5E1">Kalman fusion &amp; firmware.</text>
+      <line x1="14" y1="106" x2="192" y2="106" stroke="#1E293B" stroke-width="1" />
+      <text x="14" y="125" class="mono" font-size="9.5" fill="#38BDF8">RPi 4B · ESP32 · C · IMU</text>
+    </g>
+
+    
+    <g transform="translate(260, 56)" filter="url(#cardDrop)">
+      <polygon points="-4,-3 102,-6 210,-4 211,72 208,144 104,146 -5,144 -6,72" fill="#F4F1EA" />
+      <rect x="0" y="0" width="206" height="140" rx="7" fill="#0B1120" />
+      <rect x="0" y="0" width="206" height="140" rx="7" fill="url(#arcDots)" opacity="0.5" />
+      <rect x="14" y="14" width="104" height="20" rx="4" fill="#0B1120" stroke="#2EE55B" stroke-width="1.3" />
+      <text x="66" y="27.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#2EE55B">02 · APPLIED AI</text>
+      <text x="14" y="57" class="sans" font-size="14.5" font-weight="800" fill="#FAF7F2">LLMs &amp; Agents</text>
+      <text x="14" y="76" class="sans" font-size="10.8" fill="#CBD5E1">Local runtimes, voice AI,</text>
+      <text x="14" y="91" class="sans" font-size="10.8" fill="#CBD5E1">evals &amp; decision gates.</text>
+      <line x1="14" y1="106" x2="192" y2="106" stroke="#1E293B" stroke-width="1" />
+      <text x="14" y="125" class="mono" font-size="9.5" fill="#2EE55B">Python · llama.cpp · ML</text>
+    </g>
+
+    
+    <g transform="translate(492, 56)" filter="url(#cardDrop)">
+      <polygon points="-4,-4 106,-6 210,-3 211,70 209,144 102,146 -5,143 -6,70" fill="#F4F1EA" />
+      <rect x="0" y="0" width="206" height="140" rx="7" fill="#0B1120" />
+      <rect x="0" y="0" width="206" height="140" rx="7" fill="url(#arcDots)" opacity="0.5" />
+      <rect x="14" y="14" width="112" height="20" rx="4" fill="#F4F1EA" />
+      <text x="70" y="27.5" text-anchor="middle" class="mono" font-size="9" font-weight="800" fill="#0B1120">03 · PGCP-BDA</text>
+      <text x="14" y="57" class="sans" font-size="14.5" font-weight="800" fill="#FAF7F2">Big Data &amp; DBs</text>
+      <text x="14" y="76" class="sans" font-size="10.8" fill="#CBD5E1">Distributed pipelines,</text>
+      <text x="14" y="91" class="sans" font-size="10.8" fill="#CBD5E1">analytics &amp; time-series.</text>
+      <line x1="14" y1="106" x2="192" y2="106" stroke="#1E293B" stroke-width="1" />
+      <text x="14" y="125" class="mono" font-size="9.5" fill="#93C5FD">Spark · SQL · InfluxDB</text>
+    </g>
+
+    
+    <g transform="translate(724, 56)" filter="url(#cardDrop)">
+      <polygon points="-4,-3 106,-6 212,-4 213,72 211,144 104,146 -5,144 -6,72" fill="#F4F1EA" />
+      <rect x="0" y="0" width="208" height="140" rx="7" fill="#0B1120" />
+      <rect x="0" y="0" width="208" height="140" rx="7" fill="url(#arcDots)" opacity="0.5" />
+      <rect x="14" y="14" width="114" height="20" rx="4" fill="#11224D" stroke="#38BDF8" stroke-width="1.2" />
+      <text x="71" y="27.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#93C5FD">04 · CRAFT &amp; 3D</text>
+      <text x="14" y="57" class="sans" font-size="14.5" font-weight="800" fill="#FAF7F2">Visual Systems</text>
+      <text x="14" y="76" class="sans" font-size="10.8" fill="#CBD5E1">Playable ML labs, WebGL</text>
+      <text x="14" y="91" class="sans" font-size="10.8" fill="#CBD5E1">worlds &amp; tactile UI.</text>
+      <line x1="14" y1="106" x2="194" y2="106" stroke="#1E293B" stroke-width="1" />
+      <text x="14" y="125" class="mono" font-size="9.5" fill="#FAF7F2">Rust · Three.js · Figma</text>
+    </g>
+
+    
+    <rect x="336" y="45" width="54" height="14" rx="1.5" transform="rotate(-4 336 45)" fill="#EFE9DC" fill-opacity="0.78" />
+    
+    <rect x="794" y="45" width="54" height="14" rx="1.5" transform="rotate(5 794 45)" fill="#EFE9DC" fill-opacity="0.78" />
+
+    <rect x="0.75" y="0.75" width="958.5" height="234.5" rx="15.5" stroke="#93C5FD" stroke-opacity="0.25" stroke-width="1.5" />
+  </g>
+</svg>
