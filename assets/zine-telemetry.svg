@@ -1,0 +1,157 @@
+<svg width="960" height="284" viewBox="0 0 960 284" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="telGrain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.84" numOctaves="3" seed="27" result="noise" />
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono" />
+      <feComponentTransfer in="mono" result="soft">
+        <feFuncA type="linear" slope="0.1" />
+      </feComponentTransfer>
+      <feBlend in="SourceGraphic" in2="soft" mode="overlay" />
+    </filter>
+
+    <filter id="telShadow" x="-8%" y="-8%" width="120%" height="124%">
+      <feDropShadow dx="3" dy="6" stdDeviation="4" flood-color="#030712" flood-opacity="0.5" />
+    </filter>
+
+    <pattern id="telGrid" x="0" y="0" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#38BDF8" fill-opacity="0.16" />
+    </pattern>
+
+    <linearGradient id="telBg" x1="0" y1="0" x2="960" y2="284" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#08163A" />
+      <stop offset="48%" stop-color="#133ECC" />
+      <stop offset="100%" stop-color="#091B4A" />
+    </linearGradient>
+
+    <clipPath id="telClip">
+      <rect width="960" height="284" rx="16" />
+    </clipPath>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+      @keyframes shimmer {
+        0% { transform: translateX(-160px); opacity: 0; }
+        25% { opacity: 0.7; }
+        75% { opacity: 0.7; }
+        100% { transform: translateX(920px); opacity: 0; }
+      }
+      @keyframes liveBlink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.3; }
+      }
+      .bar-glint { animation: shimmer 4.5s ease-in-out infinite; }
+      .blink { animation: liveBlink 2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#telClip)">
+    
+    <g filter="url(#telGrain)">
+      <rect width="960" height="284" fill="url(#telBg)" />
+
+      
+      <path d="M-5,-5 L420,-5 L360,44 L290,90 L190,140 L-5,180 Z" fill="#EFECE6" />
+      <path d="M-5,-5 L410,-5 L352,40 L282,86 L184,135 L-5,172 Z" fill="#1384D1" />
+
+      
+      <path d="M965,120 L928,148 L914,194 L930,236 L904,288 L965,288 Z" fill="#F4F1EA" />
+      <path d="M965,126 L934,152 L921,196 L936,238 L912,288 L965,288 Z" fill="#2EE55B" />
+
+      
+      <path d="M-5,-5 L190,-5 L176,18 L120,24 L62,16 L-5,26 Z" fill="#C6A784" />
+    </g>
+
+    
+    <circle class="blink" cx="42" cy="28" r="4" fill="#2EE55B" />
+    <text x="54" y="32" class="mono" font-size="10.5" font-weight="700" fill="#FAF7F2" letter-spacing="0.9">ENGINEERING SIGNAL BOARD // REAL PROOF &gt; VANITY COUNTS</text>
+    <text x="928" y="32" text-anchor="end" class="mono" font-size="10" fill="#CBD5E1">PGCP-BDA · ECE · AI</text>
+
+    
+    
+    <g transform="translate(32, 48)" filter="url(#telShadow)">
+      <polygon points="-4,-4 106,-6 214,-3 215,50 213,98 104,100 -5,97 -6,48" fill="#F4F1EA" />
+      <rect x="0" y="0" width="210" height="94" rx="7" fill="#0B1120" />
+      <rect x="0" y="0" width="210" height="94" rx="7" fill="url(#telGrid)" opacity="0.5" />
+      <text x="16" y="42" class="sans" font-size="32" font-weight="900" fill="#FAF7F2">55<tspan fill="#2EE55B">+</tspan></text>
+      <text x="16" y="63" class="mono" font-size="10" font-weight="700" fill="#93C5FD">PUBLIC REPOSITORIES</text>
+      <text x="16" y="80" class="sans" font-size="10.5" fill="#94A3B8">Edge AI · Data · Systems</text>
+    </g>
+
+    
+    <g transform="translate(260, 48)" filter="url(#telShadow)">
+      <polygon points="-4,-3 104,-6 214,-4 215,48 212,98 106,100 -5,98 -6,50" fill="#F4F1EA" />
+      <rect x="0" y="0" width="210" height="94" rx="7" fill="#0B1120" />
+      <rect x="0" y="0" width="210" height="94" rx="7" fill="url(#telGrid)" opacity="0.5" />
+      <text x="16" y="42" class="sans" font-size="32" font-weight="900" fill="#FAF7F2">797<tspan fill="#2EE55B">+</tspan></text>
+      <text x="16" y="63" class="mono" font-size="10" font-weight="700" fill="#2EE55B">ANNUAL CONTRIBUTIONS</text>
+      <text x="16" y="80" class="sans" font-size="10.5" fill="#94A3B8">Shipping &amp; experimenting live</text>
+    </g>
+
+    
+    <g transform="translate(488, 48)" filter="url(#telShadow)">
+      <polygon points="-4,-4 106,-6 214,-3 215,50 213,98 104,100 -5,97 -6,48" fill="#F4F1EA" />
+      <rect x="0" y="0" width="210" height="94" rx="7" fill="#0B1120" />
+      <rect x="0" y="0" width="210" height="94" rx="7" fill="url(#telGrid)" opacity="0.5" />
+      <text x="16" y="42" class="sans" font-size="32" font-weight="900" fill="#FAF7F2">10<tspan fill="#38BDF8">+</tspan></text>
+      <text x="16" y="63" class="mono" font-size="10" font-weight="700" fill="#38BDF8">GLOBAL HACKATHONS</text>
+      <text x="16" y="80" class="sans" font-size="10.5" fill="#94A3B8">Builder &amp; Runner-Up finishes</text>
+    </g>
+
+    
+    <g transform="translate(716, 48)" filter="url(#telShadow)">
+      <polygon points="-4,-3 106,-6 216,-4 217,48 214,98 106,100 -5,98 -6,50" fill="#F4F1EA" />
+      <rect x="0" y="0" width="212" height="94" rx="7" fill="#0B1120" />
+      <rect x="0" y="0" width="212" height="94" rx="7" fill="url(#telGrid)" opacity="0.5" />
+      <text x="16" y="42" class="sans" font-size="30" font-weight="900" fill="#FAF7F2">TOP <tspan fill="#2EE55B">40%</tspan></text>
+      <text x="16" y="63" class="mono" font-size="10" font-weight="700" fill="#93C5FD">KAGGLE IEEE BIG DATA</text>
+      <text x="16" y="80" class="sans" font-size="10.5" fill="#94A3B8">Multi-modal ML benchmarks</text>
+    </g>
+
+    
+    <g transform="translate(32, 162)" filter="url(#telShadow)">
+      <polygon points="-5,-4 448,-7 901,-4 902,52 900,102 448,105 -5,102 -7,52" fill="#F4F1EA" />
+      <rect x="0" y="0" width="896" height="98" rx="8" fill="#0B1120" />
+      <rect x="0" y="0" width="896" height="98" rx="8" fill="url(#telGrid)" opacity="0.45" />
+
+      <text x="20" y="25" class="mono" font-size="10.5" font-weight="700" fill="#FAF7F2" letter-spacing="0.6">MULTI-DOMAIN FOCUS MIX</text>
+      <text x="876" y="25" text-anchor="end" class="mono" font-size="9.5" fill="#64748B">hardware + ai + big data + craft</text>
+
+      
+      <clipPath id="barClip">
+        <rect x="20" y="37" width="856" height="16" rx="8" />
+      </clipPath>
+      <g clip-path="url(#barClip)">
+        
+        <rect x="20" y="37" width="274" height="16" fill="#1545E6" />
+        
+        <rect x="296" y="37" width="257" height="16" fill="#2EE55B" />
+        
+        <rect x="555" y="37" width="171" height="16" fill="#38BDF8" />
+        
+        <rect x="728" y="37" width="148" height="16" fill="#FAF7F2" />
+        
+        <rect class="bar-glint" x="0" y="37" width="90" height="16" fill="#FFFFFF" fill-opacity="0.32" />
+      </g>
+
+      
+      <circle cx="26" cy="76" r="4.5" fill="#1545E6" />
+      <text x="38" y="80" class="mono" font-size="10.5" fill="#E2E8F0">Big Data, Spark &amp; DBs</text>
+
+      <circle cx="246" cy="76" r="4.5" fill="#2EE55B" />
+      <text x="258" y="80" class="mono" font-size="10.5" fill="#E2E8F0">Applied AI &amp; Edge LLMs</text>
+
+      <circle cx="476" cy="76" r="4.5" fill="#38BDF8" />
+      <text x="488" y="80" class="mono" font-size="10.5" fill="#E2E8F0">ECE, IoT &amp; Physical AI</text>
+
+      <circle cx="696" cy="76" r="4.5" fill="#FAF7F2" />
+      <text x="708" y="80" class="mono" font-size="10.5" fill="#E2E8F0">3D WebGL &amp; UI Craft</text>
+    </g>
+
+    
+    <rect x="114" y="38" width="48" height="13" rx="1.5" transform="rotate(-6 114 38)" fill="#EFE9DC" fill-opacity="0.78" />
+    <rect x="796" y="38" width="48" height="13" rx="1.5" transform="rotate(6 796 38)" fill="#EFE9DC" fill-opacity="0.78" />
+
+    <rect x="0.75" y="0.75" width="958.5" height="282.5" rx="15.5" stroke="#93C5FD" stroke-opacity="0.25" stroke-width="1.5" />
+  </g>
+</svg>

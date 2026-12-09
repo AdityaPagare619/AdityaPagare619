@@ -1,0 +1,74 @@
+<svg width="960" height="164" viewBox="0 0 960 164" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="qGrain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" seed="41" result="noise" />
+      <feColorMatrix type="saturate" values="0" in="noise" result="mono" />
+      <feComponentTransfer in="mono" result="soft">
+        <feFuncA type="linear" slope="0.1" />
+      </feComponentTransfer>
+      <feBlend in="SourceGraphic" in2="soft" mode="overlay" />
+    </filter>
+
+    <filter id="qDrop" x="-6%" y="-10%" width="114%" height="128%">
+      <feDropShadow dx="3" dy="6" stdDeviation="4" flood-color="#030712" flood-opacity="0.52" />
+    </filter>
+
+    <pattern id="qDots" x="0" y="0" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#93C5FD" fill-opacity="0.18" />
+    </pattern>
+
+    <linearGradient id="qBg" x1="0" y1="0" x2="960" y2="164" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1440D0" />
+      <stop offset="55%" stop-color="#0A1E4E" />
+      <stop offset="100%" stop-color="#1545E6" />
+    </linearGradient>
+
+    <clipPath id="qClip">
+      <rect width="960" height="164" rx="16" />
+    </clipPath>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+      @keyframes curBlink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      .cursor { animation: curBlink 1s steps(1) infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#qClip)">
+    <g filter="url(#qGrain)">
+      <rect width="960" height="164" fill="url(#qBg)" />
+
+      
+      <path d="M-5,-5 L78,-5 L54,28 L24,52 L-5,68 Z" fill="#F4F1EA" />
+      <path d="M-5,-5 L70,-5 L48,24 L19,46 L-5,60 Z" fill="#2EE55B" />
+
+      
+      <path d="M840,168 L874,132 L922,122 L965,104 L965,168 Z" fill="#C6A784" />
+    </g>
+
+    
+    <g transform="translate(46, 22)" filter="url(#qDrop)">
+      <polygon points="-6,-5 434,-8 874,-4 876,60 872,124 434,127 -6,123 -8,60" fill="#F4F1EA" />
+      <rect x="0" y="0" width="868" height="118" rx="8" fill="#0B1120" />
+      <rect x="0" y="0" width="868" height="118" rx="8" fill="url(#qDots)" opacity="0.55" />
+
+      
+      <text x="24" y="54" class="sans" font-size="54" font-weight="900" fill="#1545E6" fill-opacity="0.85">“</text>
+
+      
+      <text x="64" y="49" class="sans" font-size="18.5" font-weight="800" fill="#FAF7F2">Software gets boring the moment you stop questioning how the</text>
+      <text x="64" y="75" class="sans" font-size="18.5" font-weight="800" fill="#FAF7F2"><tspan fill="#38BDF8">metal</tspan>, the <tspan fill="#2EE55B">data</tspan>, and the <tspan fill="#93C5FD">model</tspan> actually talk to each other.</text>
+
+      
+      <line x1="64" y1="90" x2="840" y2="90" stroke="#1E293B" stroke-width="1" />
+      <text x="64" y="108" class="mono" font-size="10.5" font-weight="600" fill="#64748B">// FIELD NOTE · HARDWARE → DATA → INTELLIGENCE</text>
+      <text x="840" y="108" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#2EE55B">— ADITYA PAGARE <tspan class="cursor">█</tspan></text>
+    </g>
+
+    
+    <rect x="836" y="11" width="60" height="16" rx="1.5" transform="rotate(9 836 11)" fill="#EFE9DC" fill-opacity="0.78" />
+
+    <rect x="0.75" y="0.75" width="958.5" height="162.5" rx="15.5" stroke="#93C5FD" stroke-opacity="0.25" stroke-width="1.5" />
+  </g>
+</svg>
