@@ -23,8 +23,9 @@
   <a href="#whoami"><kbd>01 WHOAMI</kbd></a>
   <a href="#domain-atlas"><kbd>02 DOMAINS</kbd></a>
   <a href="#engineering-signal"><kbd>03 SIGNAL</kbd></a>
-  <a href="#field-note"><kbd>04 FIELD NOTE</kbd></a>
-  <a href="#open-channels"><kbd>05 CONTACT</kbd></a>
+  <a href="#repositories"><kbd>04 REPOSITORIES</kbd></a>
+  <a href="#field-note"><kbd>05 FIELD NOTE</kbd></a>
+  <a href="#open-channels"><kbd>06 CONTACT</kbd></a>
 </p>
 
 <!-- EXTERNAL LINKS                                             -->
@@ -69,29 +70,34 @@
   <img align="right" width="215" src="https://octodex.github.com/images/daftpunktocat-thomas.gif" alt="Animated Daft Punk Octocat" />
 </a>
 
-Hey, I’m **Aditya** — an engineer who refuses to stay locked inside a single box.
+**Hey, I’m Aditya** — an engineer who refuses to stay locked inside a single box.
 
-I started in **Electronics & Communication Engineering (B.Tech ECE)** wiring up microcontrollers, real-time sensors, and embedded Linux hardware. That curiosity pulled me deep into **Edge AI & Local LLMs**, and now I’m scaling up through **PGCP in Big Data Analytics (C-DAC)**—diving into distributed data pipelines, databases, and large-scale analytics.
+**Origin → pivot → scale**
 
-This GitHub is my **living engineering playground**—not a polished brochure. You’ll find low-level C firmware sitting next to Spark pipelines, on-device AI runtimes, interactive 3D physics worlds, and experiments I broke at 2 AM just to see how they tick.
+- **Roots · Electronics & Communication Engineering (B.Tech ECE):** wiring up microcontrollers, real-time sensors, and embedded Linux hardware.
+- **Pivot · Edge AI & Local LLMs:** curiosity pulled into local inference, agentic tooling, and intelligent software.
+- **Scale · PGCP in Big Data Analytics (C-DAC):** distributed data pipelines, databases, analytics, and large-scale data workflows.
+
+> [!TIP]
+> **Playground mode.** This GitHub is my **living engineering playground**—not a polished brochure. Low-level C firmware sits next to Spark pipelines, on-device AI runtimes, interactive 3D physics worlds, and experiments I broke at <kbd>2 AM</kbd> just to see how they tick.
 
 <br clear="right">
 
 > [!NOTE]
-> **WHAT KEEPS ME UP AT 2 AM**
+> **WHAT KEEPS ME UP AT <kbd>2 AM</kbd>**
 
 <!-- BENTO + MILLER + HICK + GESTALT + FITTS + PROGRESSIVE DISCLOSURE -->
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
 
-<strong><code>AI + FRAMEWORKS</code></strong><br><br>
+<kbd>AI + FRAMEWORKS</kbd><br><br>
 <strong>Benchmarking freshly dropped AI models &amp; dev frameworks</strong> the week they launch—stress-testing quantization, latency, and real limits.
 
 </td>
 <td width="50%" valign="top">
 
-<strong><code>ARCHITECTURE</code></strong><br><br>
+<kbd>ARCHITECTURE</kbd><br><br>
 <strong>Tracking emerging tech &amp; architecture shifts</strong> across distributed data engines, agentic tooling, and local inference.
 
 </td>
@@ -99,13 +105,13 @@ This GitHub is my **living engineering playground**—not a polished brochure. Y
 <tr>
 <td width="50%" valign="top">
 
-<strong><code>PHYSICAL AI</code></strong><br><br>
+<kbd>PHYSICAL AI</kbd><br><br>
 <strong>Prototyping Physical AI &amp; edge hardware</strong>—bridging real-world sensors, silicon constraints, and intelligent software.
 
 </td>
 <td width="50%" valign="top">
 
-<strong><code>CRAFT</code></strong><br><br>
+<kbd>CRAFT</kbd><br><br>
 <strong>Craft outside pure code</strong>—producing fusion music (traditional instrumentation + electronic beats) and designing tactile editorial UI systems.
 
 </td>
@@ -189,56 +195,56 @@ fuel      = "tea + caffeine + midnight curiosity"
 > **Pick your orbit.** Open a drawer for tools, current direction, and outputs; the diagram above shows how all four domains feed one another.
 
 <details>
-<summary><strong>01 · Physical AI &amp; IoT</strong> — sensors → firmware → intelligent systems</summary>
+<summary><kbd>01</kbd> <strong>Physical AI &amp; IoT</strong> — sensors → firmware → intelligent systems</summary>
 
 <br>
 
-**Starts with:** Electronics & Communication Engineering, real-time sensors, microcontrollers, embedded Linux, and hardware prototyping.
+<kbd>STARTS WITH</kbd> Electronics & Communication Engineering, real-time sensors, microcontrollers, embedded Linux, and hardware prototyping.
 
-**Field kit:** `Raspberry Pi 4B` · `ESP32-C3` · `C` · `IMU` · sensor fusion · Kalman fusion · embedded Linux.
+<kbd>FIELD KIT</kbd> `Raspberry Pi 4B` · `ESP32-C3` · `C` · `IMU` · sensor fusion · Kalman fusion · embedded Linux.
 
-**Output:** physical-world signals connected to silicon constraints and intelligent software; Physical AI and edge-hardware prototypes.
+<kbd>OUTPUT</kbd> physical-world signals connected to silicon constraints and intelligent software; Physical AI and edge-hardware prototypes.
 
 </details>
 
 <details>
-<summary><strong>02 · Applied AI &amp; Agents</strong> — local inference → evaluation → shipped tools</summary>
+<summary><kbd>02</kbd> <strong>Applied AI &amp; Agents</strong> — local inference → evaluation → shipped tools</summary>
 
 <br>
 
-**Starts with:** curiosity about freshly dropped models, frameworks, Local LLMs, Edge AI, Agent Harnesses, and practical assistants.
+<kbd>STARTS WITH</kbd> curiosity about freshly dropped models, frameworks, Local LLMs, Edge AI, Agent Harnesses, and practical assistants.
 
-**Field kit:** ML · quantization · latency · evaluation gates · agentic tooling · model benchmarks · structured workflows.
+<kbd>FIELD KIT</kbd> ML · quantization · latency · evaluation gates · agentic tooling · model benchmarks · structured workflows.
 
-**Output:** measured experiments and shipped tools; stress-test real limits instead of trusting a demo.
+<kbd>OUTPUT</kbd> measured experiments and shipped tools; stress-test real limits instead of trusting a demo.
 
 </details>
 
 <details>
-<summary><strong>03 · Big Data &amp; Databases</strong> — raw records → clean pipelines → decisions</summary>
+<summary><kbd>03</kbd> <strong>Big Data &amp; Databases</strong> — raw records → clean pipelines → decisions</summary>
 
 <br>
 
-**Starts with:** dense records, distributed data, relational and time-series databases, and the C-DAC PGCP-BDA track.
+<kbd>STARTS WITH</kbd> dense records, distributed data, relational and time-series databases, and the C-DAC PGCP-BDA track.
 
-**Field kit:** Apache Spark · PySpark · SQL · ETL · MySQL · PostgreSQL · SQLite WAL · InfluxDB · query performance.
+<kbd>FIELD KIT</kbd> Apache Spark · PySpark · SQL · ETL · MySQL · PostgreSQL · SQLite WAL · InfluxDB · query performance.
 
-**Output:** clean pipelines, analytics, verified database workflows, and decisions that can be checked.
+<kbd>OUTPUT</kbd> clean pipelines, analytics, verified database workflows, and decisions that can be checked.
 
 </details>
 
 <details>
-<summary><strong>04 · Visual Systems &amp; Craft</strong> — code + tactile design + 3D worlds</summary>
+<summary><kbd>04</kbd> <strong>Visual Systems &amp; Craft</strong> — code + tactile design + 3D worlds</summary>
 
 <br>
 
-**Starts with:** curiosity about how technical systems feel, look, move, and connect for real people.
+<kbd>STARTS WITH</kbd> curiosity about how technical systems feel, look, move, and connect for real people.
 
-**Field kit:** Rust · Three.js / WebGL · Playable ML labs · Interactive 3D physics worlds · tactile editorial UI systems · Figma.
+<kbd>FIELD KIT</kbd> Rust · Three.js / WebGL · Playable ML labs · Interactive 3D physics worlds · tactile editorial UI systems · Figma.
 
-**Output:** interactive 3D worlds, visual systems, accessible interface prototypes, and creative work outside pure code.
+<kbd>OUTPUT</kbd> interactive 3D worlds, visual systems, accessible interface prototypes, and creative work outside pure code.
 
-**Outside code:** fusion music combining traditional instrumentation with electronic beats; detail-obsessed design and experimentation.
+<kbd>OUTSIDE CODE</kbd> fusion music combining traditional instrumentation with electronic beats; detail-obsessed design and experimentation.
 
 </details>
 
@@ -287,7 +293,7 @@ flowchart LR
 </p>
 
 <!-- LIVE CONTRIBUTION PULSE                                     -->
-<h3><code>LIVE CONTRIBUTION PULSE</code></h3>
+<h3><kbd>LIVE</kbd> <code>CONTRIBUTION PULSE</code></h3>
 
 <p align="center">
   <a href="https://github.com/AdityaPagare619">
@@ -300,19 +306,82 @@ flowchart LR
 </p>
 
 <details>
-<summary><strong>How to read this board</strong></summary>
+<summary><kbd>GUIDE</kbd> <strong>How to read this board</strong></summary>
 
 <br>
 
-- **Signal, not vanity:** the visual emphasizes repositories, contributions, hackathons, competitions, and domain breadth already shown in the asset.
-- **Browse proof:** open the [repositories](https://github.com/AdityaPagare619?tab=repositories) rather than trusting a polished brochure.
-- **Competitions:** [Kaggle](https://www.kaggle.com/adityapaagare) · [HackerRank](https://www.hackerrank.com/profile/adityaonline5321) · [LinkedIn](https://www.linkedin.com/in/aditya-pagare-891606285/).
-- **Optional generated extras:** `.github/workflows/zine-pulse.yml` can refresh `dist/zine-snake-dark.svg`, `dist/zine-snake-light.svg`, and `profile-3d-contrib/`; those outputs aren’t rendered until present.
+- <kbd>SIGNAL</kbd> **Scan, don’t inflate:** repositories, contributions, hackathons, competitions, and domain breadth; no invented counts or vanity metrics.
+- <kbd>PROOF</kbd> **Browse verified work:** open [repositories](https://github.com/AdityaPagare619?tab=repositories) or the [domain-wise repository map](#repositories); tests, artifacts, sources, and limitations matter.
+- <kbd>ARENA</kbd> **Competitions:** [Kaggle](https://www.kaggle.com/adityapaagare) · [HackerRank](https://www.hackerrank.com/profile/adityaonline5321) · [LinkedIn](https://www.linkedin.com/in/aditya-pagare-891606285/).
+- <kbd>OPTIONAL</kbd> **Generated extras:** `.github/workflows/zine-pulse.yml` can refresh `dist/zine-snake-dark.svg`, `dist/zine-snake-light.svg`, and `profile-3d-contrib/`; those outputs aren’t rendered until present.
 
 </details>
 
 <!-- ========================================================= -->
-<!-- 04 // FIELD NOTE                                           -->
+<!-- 04 // REPOSITORY MAP                                       -->
+<!-- ========================================================= -->
+
+<a id="repositories"></a>
+
+## `04 // REPOSITORY MAP · PROOF BY DOMAIN`
+
+> [!IMPORTANT]
+> **Curated, not padded.** Two concrete starting points per domain; repository names, descriptions, links, and stack details are checked against GitHub. Inspect source, tests, artifacts, scope, and limitations; no invented projects, stars, testimonials, or generated outputs.
+
+<details>
+<summary><kbd>01</kbd> <strong>Physical AI &amp; IoT</strong> — on-device intelligence + embodied systems</summary>
+
+<br>
+
+- [`aura-v4`](https://github.com/AdityaPagare619/aura-v4) — On-device assistant; active inference; 4-tier memory; emergent dimension discovery; <kbd>Rust + Android</kbd>.
+- [`aura-v3`](https://github.com/AdityaPagare619/aura-v3) — Privacy-first personal mobile assistant; ReAct loop; hierarchical memory; curiosity engine; <kbd>Python · Android / Termux</kbd>; offline.
+
+<kbd>LOOK FOR</kbd> Runtime constraints · memory design · on-device inference · privacy · verification.
+
+</details>
+
+<details>
+<summary><kbd>02</kbd> <strong>Applied AI &amp; Agents</strong> — intent + language + evaluation</summary>
+
+<br>
+
+- [`intent-lock`](https://github.com/AdityaPagare619/intent-lock) — Deterministic guarantee layer for voice AI; <kbd>TypeScript</kbd>. Repository tagline: **Alexa guesses. Intent Lock proves.**
+- [`polyglot-phonetic-judo`](https://github.com/AdityaPagare619/polyglot-phonetic-judo) — Vowel-preserving phonetic skeletons + ASR homophone clusters + articulatory edit distance; Indic-language voice queries; <kbd>TypeScript</kbd>; zero-dependency.
+
+<kbd>LOOK FOR</kbd> Deterministic checks · intent safety · phonetic matching · multilingual edge cases · tests.
+
+</details>
+
+<details>
+<summary><kbd>03</kbd> <strong>Big Data &amp; Databases</strong> — pipelines + audit + decisions</summary>
+
+<br>
+
+- [`petu-labs-trafficflowbench`](https://github.com/AdityaPagare619/petu-labs-trafficflowbench) — TrafficFlowBench solution; IEEE Big Data Cup pipeline; architecture; decision log; <kbd>Python</kbd>. Repository mentions a certified `0.85330` floor.
+- [`ghost-data-still-exists`](https://github.com/AdityaPagare619/ghost-data-still-exists) — Deterministic deletion-audit engine for Northstar Shop; <kbd>Python</kbd>. **Model describes, deterministic code decides.**
+
+<kbd>LOOK FOR</kbd> Reproducible pipelines · data validation · architecture decisions · scoring · audit trails.
+
+</details>
+
+<details>
+<summary><kbd>04</kbd> <strong>Visual Systems &amp; Craft</strong> — interactive learning + responsive interfaces</summary>
+
+<br>
+
+- [`llm-academy`](https://github.com/AdityaPagare619/llm-academy) — Build a transformer from nothing; 14 interactive modules; construction labs; live in-browser engines; <kbd>HTML + JavaScript</kbd>; no build step.
+- [`Rankak-Landing-Page`](https://github.com/AdityaPagare619/Rankak-Landing-Page) — Responsive landing page; desktop + tablet + mobile layouts; <kbd>JavaScript</kbd>.
+
+<kbd>LOOK FOR</kbd> Accessible interaction · responsive behavior · visual hierarchy · inspectable code · progressive disclosure.
+
+</details>
+
+<p align="center">
+  <a href="https://github.com/AdityaPagare619?tab=repositories"><kbd>VIEW ALL 55+ PUBLIC REPOSITORIES →</kbd></a>
+</p>
+
+<!-- ========================================================= -->
+<!-- 05 // FIELD NOTE                                           -->
 <!-- ========================================================= -->
 
 <p align="center">
@@ -321,14 +390,18 @@ flowchart LR
 
 <a id="field-note"></a>
 
-## `04 // FIELD NOTE`
+## `05 // FIELD NOTE`
 
 <p align="center">
   <img src="./assets/zine-quote.svg" width="100%" alt="Quote: Software gets boring the moment you stop questioning how the metal, the data, and the model actually talk to each other. — Aditya Pagare" />
 </p>
 
+<p align="center">
+  <kbd>METAL</kbd> → <kbd>DATA</kbd> → <kbd>INTELLIGENCE</kbd>
+</p>
+
 <!-- ========================================================= -->
-<!-- 05 // OPEN CHANNELS                                        -->
+<!-- 06 // OPEN CHANNELS                                        -->
 <!-- ========================================================= -->
 
 <p align="center">
@@ -337,61 +410,67 @@ flowchart LR
 
 <a id="open-channels"></a>
 
-## `05 // OPEN CHANNELS`
+## `06 // OPEN CHANNELS · PICK A ROUTE`
 
-<p align="center">
-  <a href="https://adityapagare619.framer.website/"><strong>Portfolio</strong></a>
-  ·
-  <a href="https://www.linkedin.com/in/aditya-pagare-891606285/"><strong>LinkedIn</strong></a>
-  ·
-  <a href="https://www.kaggle.com/adityapaagare"><strong>Kaggle</strong></a>
-  ·
-  <a href="https://www.hackerrank.com/profile/adityaonline5321"><strong>HackerRank</strong></a>
-  ·
-  <a href="https://github.com/AdityaPagare619?tab=repositories"><strong>Repositories</strong></a>
-</p>
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+<kbd>PORTFOLIO</kbd><br><br>
+<a href="https://adityapagare619.framer.website/"><strong>Portfolio</strong></a><br>
+Shipped work · projects · creative craft.
+
+</td>
+<td width="50%" valign="top">
+
+<kbd>LINKEDIN</kbd><br><br>
+<a href="https://www.linkedin.com/in/aditya-pagare-891606285/"><strong>LinkedIn</strong></a><br>
+Professional profile · network · updates.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<kbd>KAGGLE</kbd><br><br>
+<a href="https://www.kaggle.com/adityapaagare"><strong>Kaggle</strong></a><br>
+Data science · ML · competitions.
+
+</td>
+<td width="50%" valign="top">
+
+<kbd>HACKERRANK</kbd><br><br>
+<a href="https://www.hackerrank.com/profile/adityaonline5321"><strong>HackerRank</strong></a><br>
+SQL · code practice · skills.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<kbd>GITHUB</kbd><br><br>
+<a href="https://github.com/AdityaPagare619?tab=repositories"><strong>Repositories</strong></a><br>
+55+ public repositories · source · experiments.
+
+</td>
+<td width="50%" valign="top">
+
+<kbd>CURATED</kbd><br><br>
+<a href="#repositories"><strong>Domain-wise repository map</strong></a><br>
+Physical AI · Applied AI · Big Data · Visual Systems.
+
+</td>
+</tr>
+</table>
 
 <details>
-<summary><strong>What I’m looking for</strong></summary>
+<summary><kbd>FIT</kbd> <strong>What I’m looking for</strong></summary>
 
 <br>
 
-- Full-time roles, internships, research collaborations, and high-ownership engineering work.
-- Data Science & Analytics · Data Engineering & Databases · Applied AI & Evaluation · Physical AI & Edge · Interactive 3D & Systems Craft.
-- Conversations across hardware → data → intelligence, especially when curiosity matters as much as output.
-
-</details>
-
-<details>
-<summary><strong>Profile design system</strong> — cobalt + acid-green zine, native GitHub components</summary>
-
-<br>
-
-- **Palette:** ink `#0B1120` · cobalt `#1545E6` · acid `#2EE55B` · cerulean `#38BDF8` · paper `#F4F1EA` · mist `#93C5FD` · light paper `#FAF7F2`.
-- **Texture:** halftone dots, checker fragments, kraft scraps, torn paper, hairline rules, hard shadows, scanner sweeps, and mixed-media collage details inside the SVG assets.
-- **Type:** strong headings, readable body, monospace `kbd` labels, code, Unicode dashboards, `diff`, and Mermaid labels; no pretend custom webfonts.
-- **Motion:** pulse, blink, scanner, flow-dash, typing, and generated contribution motion; short restrained animation; reduced-motion support in bundled SVGs; meaning never depends on animation alone.
-- **Composition:** full-width banners; `01 → 05` reading flow; restrained bento grid; native callouts; collapsible drawers; floating animated character; Mermaid; live contributions; `<picture>`; kinetic ticker; `kbd` navigation; field kit; quote; closing banner.
-- **UX laws:** chunking + Miller; fewer choices + Hick; clear targets + Fitts; proximity + similarity + closure + figure-ground + Gestalt; familiar conventions + Jakob; progressive disclosure; scanability; serial position; peak-end; accessible contrast + motion.
-- **Responsive & safe rendering:** relative image paths; `width="100%"`; meaningful `alt`; explicit reading order; no custom JavaScript; no arbitrary inline CSS; no concealed claims; GitHub-safe HTML + Markdown only.
-- **State:** current / next / experimenting / shipping / verified / unverified; honest empty states; no fake placeholders; no invented metrics.
-- **GitHub rendering limit:** page backgrounds, section colors, spacing, type, animation timing, and skeletal CSS cannot be restyled from README; reusable SVG artwork carries the stronger visual system.
-
-</details>
-
-<details>
-<summary><strong>Profile ethics, accessibility &amp; trust</strong></summary>
-
-<br>
-
-> [!IMPORTANT]
-> **Keep the signal honest.**
-> - **No invented proof:** avoid fake followers, stars, contributions, rankings, testimonials, credentials, projects, or generated artifacts; check claims against repositories, sources, or other verifiable evidence, and correct errors openly.
-> - **Accessibility:** keep readable text alongside decoration; provide `alt`, SVG `<title>` / `<desc>`, clear links, and non-color-only meaning; bundled animations include reduced-motion rules where supported. External animation is not required to understand the profile.
-> - **Privacy:** never commit secrets, credentials, private data, or confidential work; external images and badges receive ordinary rendering requests; the profile-view badge does not require reader tracking beyond what that service itself provides.
-> - **Credit & ownership:** external artwork, emojis, services, and generated assets remain their creators’; don’t claim ownership or remove attribution; credit contributors and sources.
-> - **Responsible work:** prefer reproducible, maintainable, inclusive, and useful builds; share limitations; make corrections; don’t disguise what was tested, measured, or generated.
-> - **No concealment:** unknowns, unverified claims, rendering limits, failed checks, and corrections are stated rather than hidden; collapsible drawers hide reading depth, not inconvenient truths.
+- <kbd>ROLES</kbd> Full-time roles, internships, research collaborations, and high-ownership engineering work.
+- <kbd>DOMAINS</kbd> Data Science &amp; Analytics · Data Engineering &amp; Databases · Applied AI &amp; Evaluation · Physical AI &amp; Edge · Interactive 3D &amp; Systems Craft.
+- <kbd>THEME</kbd> Conversations across hardware → data → intelligence, especially when curiosity matters as much as output.
 
 </details>
 
