@@ -1,0 +1,42 @@
+name: Zine Contribution Pulse
+
+on:
+  schedule:
+    # Runs daily at 18:30 UTC (midnight IST)
+    - cron: "30 18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate-visuals:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      # 1. Animated Cobalt + Acid-Green Contribution Snake
+      - name: Generate Custom Zine Snake SVG
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/zine-snake-dark.svg?color_snake=#2EE55B&color_dots=#0F172A,#1E3A8A,#1545E6,#38BDF8,#2EE55B
+            dist/zine-snake-light.svg?color_snake=#1545E6&color_dots=#E2E8F0,#BFDBFE,#60A5FA,#1545E6,#22C55E
+
+      # 2. Animated 3D Isometric Contribution Skyline
+      - name: Generate 3D Isometric Contribution Calendar
+        uses: yoshi389111/github-profile-3d-contrib@0.7.1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      # 3. Commit both directly into your repo so they load with zero API lag
+      - name: Commit generated contribution visuals
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dist/ profile-3d-contrib/
+          git diff --staged --quiet || git commit -m "chore: refresh zine contribution visuals"
+          git push
